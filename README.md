@@ -72,7 +72,7 @@ Reducto is an agentic document platform that provides a REST API for parsing, ex
 
 Everything profiled for Reducto is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reducto/](https://apis.io/providers/reducto/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (18)
 
 - [Reducto Cancel API](https://apis.io/apis/reducto/reducto-cancel-api/) — The Cancel API from Reducto — 1 operation(s) for cancel.
 - [Reducto Classify API](https://apis.io/apis/reducto/reducto-classify-api/) — The Classify API from Reducto — 1 operation(s) for classify.
@@ -91,6 +91,7 @@ Everything profiled for Reducto is published on APIs.io rather than in this repo
 - [Reducto Split Async API](https://apis.io/apis/reducto/reducto-split-async-api/) — The Split Async API from Reducto — 1 operation(s) for split async.
 - [Reducto Upload API](https://apis.io/apis/reducto/reducto-upload-api/) — The Upload API from Reducto — 1 operation(s) for upload.
 - [Reducto Version API](https://apis.io/apis/reducto/reducto-version-api/) — The Version API from Reducto — 1 operation(s) for version.
+- [Reducto Classify Async API](https://apis.io/apis/reducto/reducto-classify-async-api/) — The Classify Async API from Reducto, for classify async.
 
 ### Published properties
 
@@ -108,21 +109,27 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Reducto Agentic Access](https://apis.io/agentic-access/reducto/reducto-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (21)
 
 The data models the API reads and writes.
 
+- [AsyncExtractConfig](https://apis.io/schemas/reducto/reducto-async-extract-config/)
+- [AsyncParseConfig](https://apis.io/schemas/reducto/reducto-async-parse-config/)
 - [AsyncExtractConfig](https://apis.io/schemas/reducto/reducto-asyncextractconfig/)
 - [AsyncParseConfig](https://apis.io/schemas/reducto/reducto-asyncparseconfig/)
+- [ClassifyConfig](https://apis.io/schemas/reducto/reducto-classify-config/)
 - [ClassifyConfig](https://apis.io/schemas/reducto/reducto-classifyconfig/)
 - [ClassifyResponse](https://apis.io/schemas/reducto/reducto-classifyresponse/)
+- [AsyncSplitConfig](https://apis.io/schemas/reducto/reducto-config-v3-async-split-config/)
 - [EditConfig](https://apis.io/schemas/reducto/reducto-editconfig/)
+- [EnhancedAsyncJobResponse](https://apis.io/schemas/reducto/reducto-enhanced-async-job-response/)
 - [ExtractSettings](https://apis.io/schemas/reducto/reducto-extractsettings/)
 - [ParseBlock](https://apis.io/schemas/reducto/reducto-parseblock/)
 - [ParseChunk](https://apis.io/schemas/reducto/reducto-parsechunk/)
 - [ParseResponse](https://apis.io/schemas/reducto/reducto-parseresponse/)
 - [Settings](https://apis.io/schemas/reducto/reducto-settings/)
 - [SplitResponse](https://apis.io/schemas/reducto/reducto-splitresponse/)
+- [SyncSplitConfig](https://apis.io/schemas/reducto/reducto-sync-split-config/)
 - [SyncExtractConfig](https://apis.io/schemas/reducto/reducto-syncextractconfig/)
 - [SyncParseConfig](https://apis.io/schemas/reducto/reducto-syncparseconfig/)
 - [SyncSplitConfig](https://apis.io/schemas/reducto/reducto-syncsplitconfig/)
@@ -181,11 +188,12 @@ Postman and Open Collection request collections.
 - [Reducto Cancel Job API](https://apis.io/collections/reducto/postman-reducto-job-api/)
 - …and 9 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Reducto — jsonschema rules](https://apis.io/rules/reducto/reducto-jsonschema-spectral-rules/)
+- [Reducto API Rules](https://apis.io/rules/reducto/reducto-rules/)
 
 #### Security (3)
 
@@ -219,26 +227,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://reducto.ai/)
 - [Documentation](https://docs.reducto.ai/)
+- [Getting started](https://docs.reducto.ai/quickstart/index)
+- [API reference](https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse)
 - [Pricing](https://reducto.ai/pricing)
 - [Changelog](https://docs.reducto.ai/onprem/changelog)
 - [Blog](https://reducto.ai/blog)
+- [Trust centre](https://trust.reducto.ai)
+- [Terms of service](https://reducto.ai/terms)
+- [Privacy policy](https://reducto.ai/privacy)
 - [GitHub](https://github.com/reductoai)
 - [Status](https://status.reducto.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 45.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 64.6 |
+| Discoverability | 71.7 |
+| Contract quality | 70.4 |
 | Contract governance | 23.5 |
-| Operational transparency | 52.6 |
+| Operational transparency | 54.8 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 18.4 |
+| Access clarity | 46.8 |
 
-**Agent readiness 24.0** — agent-aware
+**Agent readiness 25.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -254,7 +267,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -263,6 +276,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
 
